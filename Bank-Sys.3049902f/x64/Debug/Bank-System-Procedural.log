@@ -1,0 +1,4 @@
+﻿  Bank-System-Procedural.cpp
+D:\Programming Notes\C++\Bank-System-Procedural\Bank-System-Procedural.cpp(75,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+D:\Programming Notes\C++\Bank-System-Procedural\Bank-System-Procedural.cpp(1231,1): warning C4715: 'Login': not all control paths return a value
+  Bank-System-Procedural.vcxproj -> D:\Programming Notes\C++\Bank-System-Procedural\x64\Debug\Bank-System-Procedural.exe
